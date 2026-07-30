@@ -1,85 +1,116 @@
-```markdown
-# 🏦 Bank Management System (C++ OOP)
+````markdown
+# 🏦 OOP Bank Management System
 
-A comprehensive **console-based Banking Management System** developed in **C++** using **Object-Oriented Programming (OOP)** principles. This project simulates the core functionality of a real banking system, including customer management, user authentication, financial transactions, and currency exchange.
+> A feature-rich **Bank Management System** developed in **C++** using **Object-Oriented Programming (OOP)** principles. This project simulates a real-world banking environment with client management, secure user authentication, financial transactions, money transfers, and currency exchange.
 
-The application follows a modular architecture with reusable classes, making it an excellent demonstration of object-oriented design, file handling, and software engineering best practices.
+![C++](https://img.shields.io/badge/C%2B%2B-17-blue)
+![OOP](https://img.shields.io/badge/Object--Oriented-Programming-success)
+![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 ---
 
-## ✨ Features
+# 📖 Overview
 
-### 👤 Client Management
+This project is a comprehensive console-based banking application built to demonstrate advanced **C++ programming**, **Object-Oriented Design**, and **Software Engineering** principles.
+
+The system is designed using a modular architecture where every component has a clear responsibility, making the codebase clean, maintainable, and easy to extend.
+
+It provides an interactive menu-driven interface that allows administrators to manage bank clients, users, transactions, and currencies while persisting all data using text files.
+
+---
+
+# ✨ Features
+
+## 👥 Client Management
+
 - Add new clients
 - Update client information
-- Delete existing clients
+- Delete clients
 - Search for clients
 - Display all clients
-- View account details
+- View client account details
 
-### 💰 Banking Operations
+---
+
+## 💳 Banking Operations
+
 - Deposit funds
 - Withdraw funds
 - Transfer money between clients
-- View total bank balances
-- Transaction validation
-- Transfer history and logs
+- Validate transactions
+- View total balances
+- Display transfer history
+- Generate transfer logs
 
-### 🔐 User Management
+---
+
+## 🔐 User Management
+
 - Secure login system
-- Create and manage users
+- Add new users
 - Update user information
 - Delete users
-- Permission-based access control
+- User permission management
+- Role-based access control
 
-### 💱 Currency Exchange
-- View available currencies
+---
+
+## 💱 Currency Exchange
+
+- Display available currencies
+- Search currencies
 - Update exchange rates
 - Currency converter
-- Exchange calculator
+- Exchange rate calculator
 
-### 📁 Data Management
-- Persistent storage using text files
-- Automatic data loading and saving
+---
+
+## 📂 Data Management
+
+- File-based database
+- Automatic data persistence
 - Input validation
 - Error handling
+- Structured data storage
 
 ---
 
-# 🏗️ System Architecture
+# 🏗️ Object-Oriented Design
 
-The project is designed using **Object-Oriented Programming** concepts.
+This project demonstrates the practical application of core **Object-Oriented Programming** concepts.
 
-### OOP Principles Applied
+✅ Encapsulation
 
-- ✅ Encapsulation
-- ✅ Abstraction
-- ✅ Inheritance
-- ✅ Composition
-- ✅ Modular Design
-- ✅ Data Hiding
-- ✅ Reusable Components
+✅ Abstraction
 
-Each responsibility is separated into dedicated classes, resulting in a clean and maintainable codebase.
+✅ Inheritance
+
+✅ Composition
+
+✅ Modular Design
+
+✅ Separation of Concerns
+
+✅ Reusable Components
+
+Each feature is implemented in its own class, creating a scalable and maintainable architecture.
 
 ---
 
-# 📂 Project Structure
+# 📁 Project Structure
 
-```
-
-Bank Project in OOP
+```text
+OOP-Bank-Management-System
 │
-├── Bank Project in OOP.cpp
-│
-├── Core Classes
+├── Core
 │   ├── clsBankClient
 │   ├── clsUser
 │   ├── clsCurrency
 │   ├── clsScreen
-│   ├── clsInputValidate
 │   ├── clsDate
 │   ├── clsUtil
+│   ├── clsInputValidate
 │   └── ...
 │
 ├── Screens
@@ -91,20 +122,20 @@ Bank Project in OOP
 │   ├── Currency Exchange
 │   └── Transfer Logs
 │
-├── Data Files
+├── Data
 │   ├── Clients.txt
 │   ├── Users.txt
 │   └── Currencies.txt
 │
+├── OOP Bank Management System.cpp
 └── README.md
-
-````
+```
 
 ---
 
-# 🛠️ Technologies Used
+# ⚙️ Technologies Used
 
-- **C++**
+- C++
 - Object-Oriented Programming (OOP)
 - Standard Template Library (STL)
 - File Handling
@@ -115,104 +146,120 @@ Bank Project in OOP
 
 # 🚀 Getting Started
 
-## Prerequisites
-
-- Visual Studio 2022 (or later)
-- C++17 compatible compiler
-
-## Installation
-
-1. Clone the repository
+## Clone the repository
 
 ```bash
-git clone https://github.com/your-username/oop-bank-management-system.git
-````
+git clone https://github.com/TakroriF/oop-bank-management-system
+```
 
-2. Open the solution in Visual Studio.
+## Open the project
 
-3. Build the project.
+Open the solution using **Visual Studio**.
 
-4. Run the application.
+## Build
+
+Compile the project using the **Debug** or **Release** configuration.
+
+## Run
+
+Execute the application and start exploring the banking system.
+
+---
+
+# 🖥️ System Modules
+
+- Login System
+- Main Menu
+- Client Management
+- User Management
+- Transactions
+- Currency Exchange
+- Transfer History
+- Permission Management
 
 ---
 
 # 📸 Screenshots
 
-> Add screenshots here after uploading your project.
+Add screenshots here after uploading the project.
 
 Example:
 
-* Login Screen
-* Main Menu
-* Client Management
-* Transactions Menu
-* Currency Exchange
-* Transfer Log
+```
+screenshots/
+│
+├── Login.png
+├── MainMenu.png
+├── Clients.png
+├── Transactions.png
+├── CurrencyExchange.png
+└── TransferLogs.png
+```
 
 ---
 
-# 📚 What I Learned
+# 📚 Skills Demonstrated
 
-Through this project I gained practical experience with:
+This project demonstrates experience with:
 
-* Designing large-scale C++ applications
-* Applying Object-Oriented Programming principles
-* Building modular software architecture
-* File-based data persistence
-* Authentication and authorization systems
-* Financial transaction processing
-* Input validation and error handling
-* Creating maintainable and reusable code
+- Advanced C++ Programming
+- Object-Oriented Programming
+- Software Design
+- File-Based Database Systems
+- Authentication & Authorization
+- Financial Transaction Processing
+- Input Validation
+- Clean Code Principles
+- Modular Architecture
+- Problem Solving
 
 ---
 
 # 🔮 Future Improvements
 
-* Database integration (SQL Server / MySQL)
-* Password encryption & hashing
-* Graphical User Interface (Qt or C#)
-* Account statements
-* Loan management
-* Interest calculations
-* Online banking simulation
-* REST API integration
+- SQL Database Integration
+- Password Encryption
+- GUI Version (Qt / C#)
+- REST API
+- Loan Management
+- Interest Calculations
+- Customer Account Statements
+- Online Banking Simulation
 
 ---
 
 # 🤝 Contributing
 
-Contributions, suggestions, and improvements are welcome.
+Contributions are welcome.
 
-If you'd like to contribute:
+If you have suggestions or improvements:
 
 1. Fork the repository
 2. Create a feature branch
 3. Commit your changes
-4. Open a Pull Request
+4. Submit a Pull Request
 
 ---
 
 # ⭐ Support
 
-If you found this project useful, consider giving it a **Star ⭐** on GitHub.
+If you found this project helpful, consider giving it a **Star ⭐**.
 
-It helps others discover the project and motivates future improvements.
+Your support is greatly appreciated!
 
 ---
 
 # 👨‍💻 Author
 
-**Fawaz Al-Takrori**
+**Fawaz**
 
-Software Engineering Student
+Computer Science Student
 
-Passionate about C++, Software Engineering, and Object-Oriented Design.
+Passionate about Software Engineering, C++, and Object-Oriented Programming.
 
 ---
 
-## License
+# 📄 License
 
 This project is intended for educational and learning purposes.
-
-```
-```
+````
